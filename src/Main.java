@@ -5,13 +5,13 @@ public class Main {
         Scanner scanner= new Scanner(System.in);
         //input
         System.out.print("Enter the value of x: ");
-        int f= scanner.nextInt();
+        int x= scanner.nextInt();
         System.out.print("Enter the value of y: ");
-        int s= scanner.nextInt();
+        int y= scanner.nextInt();
         //output
         MyOwnMethods.sayHello();
-        int sum= MyOwnMethods.addTwoNumber(f, s);
-        System.out.printf("sum is: %d", sum);
+        int sum= MyOwnMethods.addTwoNumber(x, y);
+        System.out.printf("Sum of %d and %d is: %d", x, y, sum);
 
         scanner.close();
     }
